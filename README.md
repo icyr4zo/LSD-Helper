@@ -59,6 +59,22 @@ Không cần ghi chép thủ công những câu đã làm sai:
 
 Bật hoặc tắt chế độ trộn câu hỏi để thay đổi thứ tự câu hỏi giữa các lượt luyện tập, giúp hạn chế việc ghi nhớ theo thứ tự cố định.
 
+### 🧭 Chọn câu từ danh sách và làm tiếp đến hết
+
+Mở tab **Chọn câu** ở khung bên phải để xem toàn bộ câu hỏi của chương đang chọn (có ô tìm kiếm theo từ khóa). Bấm vào một câu để làm từ câu đó đến hết danh sách:
+
+- **Trộn câu TẮT:** làm đúng thứ tự trong danh sách, bắt đầu từ câu bạn chọn.
+- **Trộn câu BẬT:** câu bạn chọn đứng đầu, các câu còn lại (từ câu đó đến hết) được trộn ngẫu nhiên.
+- Khi chọn câu từ danh sách, ứng dụng bỏ qua giới hạn 20/40/60 câu để bạn làm hết phần còn lại.
+- Khi đang lọc từ khóa, "đến hết" nghĩa là đến hết danh sách kết quả lọc.
+- Tab **Bài đang làm** hiển thị lưới số câu tô màu đúng/sai để nhảy nhanh giữa các câu trong lượt hiện tại.
+
+### ⌨️ Phím tắt và giao diện sáng/tối
+
+- Phím `1–4` (hoặc `A–D`) để chọn đáp án, `←` `→` để chuyển câu.
+- Nút ở góc trên bên phải để đổi giữa chế độ tối và chế độ sáng; lựa chọn được ghi nhớ trên trình duyệt.
+- Trên điện thoại, danh sách câu mở dạng ngăn kéo từ dưới lên.
+
 ### 🔎 Tìm kiếm câu hỏi
 
 Nhập từ khóa để nhanh chóng tìm những câu hỏi có nội dung liên quan, thuận tiện khi muốn ôn tập một chủ đề cụ thể.
